@@ -1,0 +1,26 @@
+name: image_picker
+version: 0.1.0
+description: A Flutter plugin for picking images from native gallery via MethodChannel.
+homepage: https://github.com/CodePerryH/flutter_image_picker
+publish_to: 'none'
+
+environment:
+  sdk: ^3.12.0
+  flutter: '>=3.27.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.perry.image_picker
+        pluginClass: ImagePickerPlugin
